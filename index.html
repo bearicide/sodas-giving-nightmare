@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Sodas-Giving – NIGHTMARE DAD MODE</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Raleway:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="orange">
+
+<div id="fizz-layer"></div>
+<div id="spark-layer"></div>
+<div id="fx-layer"></div>
+
+<div id="app">
+
+<header>
+  <h1 class="title">Sodas-Giving</h1>
+  <p class="sub">NIGHTMARE DAD MODE · Sprecher Soda</p>
+</header>
+
+<section id="soda-row">
+  <img src="images/apple-soda.jpg" alt="Apple soda">
+  <img src="images/root-beer.jpg" alt="Root beer">
+  <img src="images/cream-soda.jpg" alt="Cream soda">
+  <img src="images/orange-cream.jpg" alt="Orange cream">
+</section>
+
+<section id="toolbar">
+  <div id="themes">
+    <button onclick="setTheme('orange')">🍊</button>
+    <button onclick="setTheme('berry')">🍓</button>
+    <button onclick="setTheme('mint')">🌿</button>
+    <button onclick="setTheme('gold')">⭐</button>
+    <button onclick="setTheme('chaos')">🔥</button>
+  </div>
+  <div id="mode-label">
+    <span id="deck-name">Holiday Mix</span>
+  </div>
+</section>
+
+<section id="game">
+  <div id="card" onclick="nextPrompt()">
+    <h2 id="mode">Tap to Start</h2>
+    <p id="prompt">Tap the card or use the buttons below to unleash Sodas-Giving.</p>
+  </div>
+
+  <div id="controls">
+    <button onclick="nextPrompt()">Next Prompt</button>
+    <button class="jerk" onclick="jerkPower()">The Jerk</button>
+    <button class="rare" onclick="rarePrompt()">Gold Prompt</button>
+    <button class="omega" onclick="omegaBurst()">OMEGA</button>
+  </div>
+</section>
+
+<footer onclick="footerTap()">
+  <p class="footer-text">
+    Stats & settings hidden here. (Tap 4x fast.)
+  </p>
+</footer>
+
+<section id="dad-panel" class="hidden">
+  <div class="panel-inner">
+    <h2>Nightmare Dad Panel</h2>
+    <p>Local-only stats. Nothing leaves this device.</p>
+    <ul>
+      <li>Total prompts: <span id="stat-prompts">0</span></li>
+      <li>Jerk uses: <span id="stat-jerk">0</span></li>
+      <li>Gold prompts: <span id="stat-rare">0</span></li>
+      <li>OMEGA presses: <span id="stat-omega">0</span></li>
+    </ul>
+    <div class="panel-buttons">
+      <button onclick="resetStats()">Reset stats</button>
+      <button onclick="togglePanel()">Close panel</button>
+    </div>
+    <p class="panel-note">
+      Great for keeping rounds balanced or calling out who’s spamming OMEGA.
+    </p>
+  </div>
+</section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
